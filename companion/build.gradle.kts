@@ -71,9 +71,9 @@ android {
     defaultConfig {
         applicationId = requireLocalProperty("wbooks.applicationId")
         minSdk = 24
-        targetSdk = 35
-        versionCode = 29
-        versionName = "1.0.8"
+        targetSdk = 36
+        versionCode = 30
+        versionName = "1.0.9"
 
         manifestPlaceholders["sentryDsn"] = localProperty("sentry.dsn")
     }

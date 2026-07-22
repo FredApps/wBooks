@@ -14,6 +14,13 @@ data class CompanionChangelogEntry(
 object CompanionChangelog {
     val ENTRIES: List<CompanionChangelogEntry> = listOf(
         CompanionChangelogEntry(
+            version = "1.0.9",
+            date = "2026-07-22",
+            notes = listOf(
+                "Updated for Android 16 compatibility to keep the app up to date with Google Play requirements. No changes to features or how the app works.",
+            ),
+        ),
+        CompanionChangelogEntry(
             version = "1.0.5",
             date = "2026-06-12",
             notes = listOf(
